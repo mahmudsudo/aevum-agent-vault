@@ -1,0 +1,15 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.24"
+optimizer = true
+optimizer_runs = 200
+# Conservative: avoids PUSH0 in case the Aevum testnet predates Shanghai.
+# If the starter kit says Shanghai+ is supported, you can drop this line.
+evm_version = "paris"
+
+[fmt]
+line_length = 120
